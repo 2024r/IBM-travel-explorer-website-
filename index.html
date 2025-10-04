@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Discover the World, Create Memories</title>
+    <meta name="description" content="Your trusted travel partner for unforgettable journeys across India and the world. Best prices, customized packages, and 24/7 support.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <span class="nav__logo-text">✈️ Travel Explorer</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#destinations" class="nav__link">Destinations</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Reviews</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">✕</div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">☰</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <h1 class="hero__title" style="color: aliceblue;">Discover the World, Create Memories</h1>
+                <p class="hero__subtitle">Your trusted travel partner for unforgettable journeys across India and the world</p>
+                
+                <div class="hero__search-box">
+                    <div class="search-form">
+                        <div class="form-group">
+                            <select class="form-control" id="hero-destination">
+                                <option value="">Select Destination</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" class="form-control" id="hero-date" placeholder="Travel Date">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" id="hero-travelers">
+                                <option value="">Travelers</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5+">5+ People</option>
+                            </select>
+                        </div>
+                        <button class="btn btn--primary hero__search-btn" id="search-packages">
+                            <span class="btn-text">Find Packages</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero__stats">
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Destinations</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2 class="section__title" style="color: aliceblue;">Why Choose Travel Explorer Pro?</h2>
+            <p class="section__subtitle">Premium travel services with unmatched reliability and customer satisfaction</p>
+            
+            <div class="services__grid" id="services-grid">
+                <!-- Services will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Indian Destinations Section -->
+    <section class="destinations section indian-destinations" id="destinations">
+        <div class="container">
+            <h2 class="section__title" style="color: aliceblue;">Explore Incredible India</h2>
+            <p class="section__subtitle" style="color: aliceblue;" >Discover the beauty, culture, and heritage of India with our curated packages</p>
+            
+            <div class="destinations__grid" id="indian-destinations-grid">
+                <!-- Indian destinations will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- International Destinations Section -->
+    <section class="destinations section international-destinations">
+        <div class="container">
+            <h2 class="section__title">International Getaways</h2>
+            <p class="section__subtitle">Explore the world's most amazing destinations with our international packages</p>
+            
+            <div class="destinations__grid" id="international-destinations-grid">
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <h2 class="section__title" style="color: aliceblue;">What Our Travelers Say</h2>
+            <p class="section__subtitle">Real experiences from our satisfied customers</p>
+            
+            <div class="testimonials__grid" id="testimonials-grid">
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <h2 class="section__title">About Travel Explorer Pro</h2>
+                    <p class="about__description">
+                        With over 10 years of experience in the travel industry, Travel Explorer Pro has been creating unforgettable memories for thousands of travelers. We specialize in both domestic and international travel, offering personalized service and competitive pricing.
+                    </p>
+                    <p class="about__description">
+                        Our team of experienced travel professionals ensures that every aspect of your journey is carefully planned and executed. From budget-friendly packages to luxury experiences, we cater to all types of travelers.
+                    </p>
+                    
+                    <div class="about__features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🏆</div>
+                            <div class="feature-text">Award-winning travel agency</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✅</div>
+                            <div class="feature-text">100% customer satisfaction</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌍</div>
+                            <div class="feature-text">50+ destinations worldwide</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💼</div>
+                            <div class="feature-text">Professional travel experts</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about__image">
+                    <div class="image-placeholder">
+                        <div class="about-icon">✈️</div>
+                        <p>Professional Travel Team</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+    <div class="container">
+        <h2 class="section__title" style="color: aliceblue;">Get In Touch</h2>
+        <p class="section__subtitle">Ready to plan your next adventure? Contact us today!</p>
+
+        <div class="contact__content upgraded-contact">
+            <!-- Contact Info Cards -->
+            <div class="contact__info-cards">
+                <div class="contact-card">
+                    <div class="contact-card__icon">📞</div>
+                    <div class="contact-card__details">
+                        <h4>Call Us</h4>
+                        <p>+91-9876543210</p>
+                        <p>24/7 Support</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-card__icon">✉️</div>
+                    <div class="contact-card__details">
+                        <h4>Email Us</h4>
+                        <p>info@travelexplorerpro.com</p>
+                        <p>Quick Response</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-card__icon">🏢</div>
+                    <div class="contact-card__details">
+                        <h4>Visit Us</h4>
+                        <p>Travel Explorer Office</p>
+                        <p>Professional Consultation</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inquiry Form -->
+            <div class="contact__form-upgraded">
+                <form class="inquiry-form" id="inquiry-form">
+                    <h1 id="inq">Inquiry Form</h1>
+                    <div class="form-row">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <input type="tel" class="form-control" placeholder="Phone Number" required>
+                        <select class="form-control" required>
+                            <option value="">Select Service</option>
+                            <option value="domestic">Domestic Packages</option>
+                            <option value="international">International Packages</option>
+                            <option value="honeymoon">Honeymoon Packages</option>
+                            <option value="group">Group Tours</option>
+                            <option value="corporate">Corporate Travel</option>
+                        </select>
+                    </div>
+
+                    <textarea class="form-control" rows="4" placeholder="Tell us about your travel requirements..."></textarea>
+                    <button type="submit" class="btn btn--primary btn--full-width">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <span class="nav__logo-text">✈️ Travel Explorer</span>
+                    </div>
+                    <p class="footer__description">
+                        Your trusted travel partner for creating unforgettable memories. 
+                        Discover the world with our expert-curated travel experiences.
+                    </p>
+                    <div class="footer__contact">
+                        <p>📞 +91-9876543210</p>
+                        <p>✉️ info@travelexplorerpro.com</p>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Popular Destinations</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Kashmir</a></li>
+                        <li><a href="#">Kerala</a></li>
+                        <li><a href="#">Rajasthan</a></li>
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">Europe</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Domestic Tours</a></li>
+                        <li><a href="#">International Tours</a></li>
+                        <li><a href="#">Honeymoon Packages</a></li>
+                        <li><a href="#">Group Tours</a></li>
+                        <li><a href="#">Visa Assistance</a></li>
+                        <li><a href="#">Hotel Bookings</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom" >
+                <p>&copy; 2025 Travel Explorer Pro. All rights reserved. | Discover the World, Create Memories</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Destination Details Modal -->
+    <div class="modal hidden" id="destination-modal">
+        <div class="modal__overlay" id="modal-overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modal-close">✕</button>
+            
+            <div class="modal__header">
+                <img src="" alt="" class="modal__image" id="modal-image">
+                <div class="modal__info">
+                    <h2 class="modal__title" id="modal-title"></h2>
+                    <p class="modal__location" id="modal-location"></p>
+                    <div class="modal__price" id="modal-price"></div>
+                    <div class="modal__rating">
+                        <span class="rating-stars">⭐⭐⭐⭐⭐</span>
+                        <span class="rating-value" id="modal-rating"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal__body">
+                <div class="modal__description">
+                    <h3>Package Description</h3>
+                    <p id="modal-description"></p>
+                </div>
+                
+                <div class="modal__details">
+                    <div class="detail-item">
+                        <strong>Duration:</strong> <span id="modal-duration"></span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Best Time to Visit:</strong> <span id="modal-best-time"></span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Places Covered:</strong> <span id="modal-places"></span>
+                    </div>
+                </div>
+                
+                <div class="modal__actions">
+                    <button class="btn btn--primary" onclick="bookNow()">Book Now</button>
+                    <button class="btn btn--outline" onclick="getQuote()">Get Quote</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Container -->
+    <div class="notification-container" id="notification-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
